@@ -1,0 +1,83 @@
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header and navigation bar */
+header {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.nav-links {
+    list-style: none;
+    padding: 0;
+    background-color: #444;
+}
+
+.nav-links li {
+    display: inline;
+    margin: 0 10px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    display: inline-block;
+}
+
+/* Hover effect for navigation links */
+.nav-links a:hover {
+    background-color: #007bff;
+}
+
+/* Main content sections */
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Profile image styling */
+.profile-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+}
+
+/* Footer styling */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.social-links a {
+    color: #87cefa;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+/* Media query for smaller screens */
+@media (max-width: 600px) {
+    .nav-links li {
+        display: block;
+        margin: 5px 0;
+    }
+
+    main {
+        width: 95%;
+    }
+}
